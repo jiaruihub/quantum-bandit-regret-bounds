@@ -1,6 +1,7 @@
 cff-version: 1.2.0
 message: "If you use these experiments, please cite the accompanying paper, On Regret Bounds of Quantum Bandit Algorithms."
 type: software
+license: MIT
 title: "On Regret Bounds of Quantum Bandit Algorithms — Reproduction Code"
 authors:
   - family-names: Hu

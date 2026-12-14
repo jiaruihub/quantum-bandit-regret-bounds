@@ -62,3 +62,7 @@ Each mode reuses its own output paths. Save any local runs you want to keep befo
 - [Experiment guide](docs/experiments.md) explains the protocol, how to interpret each table, and how to compare a rerun with the archived data.
 
 If you use the results, please cite *On Regret Bounds of Quantum Bandit Algorithms* by Jiarui Hu, Wenzhi Chen, Sourav Chakraborty, and Lijun Chen.
+
+## License
+
+The code and accompanying documentation are available under the [MIT License](LICENSE). You may use, modify, and redistribute the software, including commercially, with the copyright and permission notices retained.
