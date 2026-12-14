@@ -1,0 +1,182 @@
+{
+  "delta": 0.0001,
+  "sigma": 0.5,
+  "sampled_sign_changes": [
+    {
+      "u_left": 6945500098630000.0,
+      "u_right": 7574121564790000.0,
+      "ratio_left": 1.6389962547948607,
+      "ratio_right": 0.8946511239604605,
+      "direction": "KO cheaper at right sample"
+    },
+    {
+      "u_left": 8259638134550000.0,
+      "u_right": 9007199254740992.0,
+      "ratio_left": 0.9876930621417902,
+      "ratio_right": 1.0701564123224878,
+      "direction": "KO not cheaper at right sample"
+    },
+    {
+      "u_left": 1.38910001973e+16,
+      "u_right": 1.51482431296e+16,
+      "ratio_left": 1.611290802963762,
+      "ratio_right": 0.87952801822913,
+      "direction": "KO cheaper at right sample"
+    },
+    {
+      "u_left": 1.65192762691e+16,
+      "u_right": 1.8014398509481984e+16,
+      "ratio_left": 0.9727584566961878,
+      "ratio_right": 1.052066580227788,
+      "direction": "KO not cheaper at right sample"
+    },
+    {
+      "u_left": 2.77820003945e+16,
+      "u_right": 3.02964862592e+16,
+      "ratio_left": 1.5845064420177755,
+      "ratio_right": 0.8650347828801027,
+      "direction": "KO cheaper at right sample"
+    },
+    {
+      "u_left": 3.30385525382e+16,
+      "u_right": 3.602879701896397e+16,
+      "ratio_left": 0.956588368946246,
+      "ratio_right": 1.0345781597303505,
+      "direction": "KO not cheaper at right sample"
+    },
+    {
+      "u_left": 5.55640007891e+16,
+      "u_right": 6.05929725183e+16,
+      "ratio_left": 1.5620322881880244,
+      "ratio_right": 0.8508904966339231,
+      "direction": "KO cheaper at right sample"
+    },
+    {
+      "u_left": 6.60771050764e+16,
+      "u_right": 7.205759403792794e+16,
+      "ratio_left": 0.9409470791510931,
+      "ratio_right": 1.0181537752500094,
+      "direction": "KO not cheaper at right sample"
+    },
+    {
+      "u_left": 1.11128001578e+17,
+      "u_right": 1.21185945037e+17,
+      "ratio_left": 1.536902217800228,
+      "ratio_right": 0.8372013186029605,
+      "direction": "KO cheaper at right sample"
+    },
+    {
+      "u_left": 1.32154210153e+17,
+      "u_right": 1.4411518807585587e+17,
+      "ratio_left": 0.9258090653370667,
+      "ratio_right": 1.0017736554093344,
+      "direction": "KO not cheaper at right sample"
+    },
+    {
+      "u_left": 2.22256003156e+17,
+      "u_right": 2.42371890073e+17,
+      "ratio_left": 1.5125679328898638,
+      "ratio_right": 0.8239456311653466,
+      "direction": "KO cheaper at right sample"
+    },
+    {
+      "u_left": 2.8823037615171174e+17,
+      "u_right": 3.14317453982e+17,
+      "ratio_left": 0.9859122393153019,
+      "ratio_right": 1.0398783928306419,
+      "direction": "KO not cheaper at right sample"
+    },
+    {
+      "u_left": 4.44512006313e+17,
+      "u_right": 4.84743780146e+17,
+      "ratio_left": 1.488992222839716,
+      "ratio_right": 0.8111031644701798,
+      "direction": "KO cheaper at right sample"
+    },
+    {
+      "u_left": 5.764607523034235e+17,
+      "u_right": 6.28634907965e+17,
+      "ratio_left": 0.9705452725818787,
+      "ratio_right": 1.0239190314732458,
+      "direction": "KO not cheaper at right sample"
+    },
+    {
+      "u_left": 8.89024012625e+17,
+      "u_right": 9.69487560293e+17,
+      "ratio_left": 1.4661401613606544,
+      "ratio_right": 0.7986548930155946,
+      "direction": "KO cheaper at right sample"
+    }
+  ],
+  "points_per_octave": 8,
+  "n_samples": 481,
+  "rational_node_significant_digits": 12,
+  "first_sample_KO_cheaper": 7574121564790000.0,
+  "last_sample_KO_not_cheaper": 8.89024012625e+17,
+  "interpretation": "sampled ordering only; no uniform lower bound or exact crossover threshold",
+  "cost_model": "explicit_finite_schedule",
+  "numerical_status": {
+    "numerical_certification": "not_certified",
+    "error_bound": null,
+    "base_decimal_precision": 60,
+    "decimal_precisions_used": [
+      50,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      72,
+      74,
+      76,
+      78,
+      80,
+      82,
+      84,
+      86,
+      88,
+      90,
+      92,
+      94,
+      96,
+      98,
+      100,
+      102,
+      104,
+      106
+    ],
+    "comparison_method": "empirical_binary64_screen_and_mpmath_comparisons",
+    "exact_components": [
+      "rational width DP",
+      "rational log2",
+      "r2 and r_out rational tails"
+    ],
+    "uncertified_components": [
+      "KO loglog constant",
+      "KO phase bits",
+      "KO R logarithm",
+      "KO majority log-tail",
+      "QMC2 r1",
+      "QMC2 t0 ceiling"
+    ]
+  },
+  "first_u_beyond_reference_limits_KO": 17179869184.0,
+  "first_u_beyond_reference_limits_QMC2": 2064909533640000.0,
+  "seconds": 185.5262324810028,
+  "reference_agreement": "passed",
+  "schedule_generation": "passed"
+}

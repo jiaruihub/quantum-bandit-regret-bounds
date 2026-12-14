@@ -1,0 +1,29 @@
+QSLB pilot: d=2, kernel=paired_uniform, trials=3, horizons=[100000, 1000000, 10000000, 100000000, 1000000000, 10000000000]
+geometry: 50 actions, max|norm-1|=0.00e+00, max|x'theta-(0.5-gap)|=0.00e+00, min pairwise distance=2.014e-03, gaps in [1.0e-04, 1.0e-02]
+controller constants: lambda=1.0, L=1.0, S=1.0 (public), hidden ||theta||=0.5 (not used)
+
+trial 0 (seed 123)
+  T=1e5: prefix=24 ok=True | KO: R=486.2 stages=35/M=65 tailQ=14092 tailR=30.4 detErr=5.3e-15 minEig=6.2e-07 exactT=True | QMC2: R=969.9 stages=24/M=65 tailQ=25755 tailR=257.6 detErr=1.9e-15 minEig=4.8e-05 exactT=True
+  T=1e6: prefix=33 ok=True | KO: R=884.0 stages=46/M=78 tailQ=6430 tailR=1.0 detErr=5.3e-15 minEig=4.3e-09 exactT=True | QMC2: R=5706.6 stages=33/M=78 tailQ=120581 tailR=146.1 detErr=5.3e-15 minEig=1.6e-06 exactT=True
+  T=1e7: prefix=40 ok=True | KO: R=1318.2 stages=55/M=92 tailQ=2283985 tailR=0.0 detErr=5.3e-15 minEig=7.0e-11 exactT=True | QMC2: R=14369.9 stages=40/M=92 tailQ=2692229 tailR=937.1 detErr=5.3e-15 minEig=6.9e-08 exactT=True
+  T=1e8: prefix=49 ok=True | KO: R=1717.9 stages=64/M=105 tailQ=18149233 tailR=0.0 detErr=5.3e-15 minEig=4.8e-13 exactT=True | QMC2: R=31574.8 stages=49/M=105 tailQ=259036 tailR=25.9 detErr=5.3e-15 minEig=1.1e-09 exactT=True
+  T=1e9: prefix=57 ok=True | KO: R=1731.3 stages=71/M=118 tailQ=113748876 tailR=0.0 detErr=5.3e-15 minEig=3.8e-15 exactT=True | QMC2: R=65331.4 stages=57/M=118 tailQ=115308453 tailR=0.0 detErr=5.3e-15 minEig=3.1e-11 exactT=True
+  T=1e10: prefix=64 ok=True | KO: R=1743.4 stages=77/M=131 tailQ=2892689100 tailR=0.0 detErr=5.3e-15 minEig=5.9e-17 exactT=True | QMC2: R=86188.7 stages=64/M=131 tailQ=1125821389 tailR=0.0 detErr=5.3e-15 minEig=4.8e-13 exactT=True
+
+trial 1 (seed 1000126)
+  T=1e5: prefix=25 ok=True | KO: R=468.4 stages=35/M=65 tailQ=13825 tailR=24.6 detErr=1.9e-15 minEig=6.2e-07 exactT=True | QMC2: R=949.6 stages=25/M=65 tailQ=3048 tailR=30.5 detErr=1.9e-15 minEig=3.4e-05 exactT=True
+  T=1e6: prefix=33 ok=True | KO: R=871.0 stages=46/M=78 tailQ=3809 tailR=0.4 detErr=5.3e-15 minEig=4.3e-09 exactT=True | QMC2: R=5561.0 stages=33/M=78 tailQ=93676 tailR=296.2 detErr=1.9e-15 minEig=1.5e-06 exactT=True
+  T=1e7: prefix=40 ok=True | KO: R=1324.6 stages=56/M=92 tailQ=84822 tailR=0.0 detErr=5.3e-15 minEig=4.1e-11 exactT=True | QMC2: R=14235.8 stages=40/M=92 tailQ=2629309 tailR=915.2 detErr=5.3e-15 minEig=6.8e-08 exactT=True
+  T=1e8: prefix=49 ok=True | KO: R=1520.4 stages=63/M=105 tailQ=28093596 tailR=0.0 detErr=5.3e-15 minEig=6.1e-13 exactT=True | QMC2: R=31216.9 stages=49/M=105 tailQ=292207 tailR=29.2 detErr=5.3e-15 minEig=1.1e-09 exactT=True
+  T=1e9: prefix=56 ok=True | KO: R=1799.2 stages=71/M=118 tailQ=209483255 tailR=0.0 detErr=5.3e-15 minEig=4.8e-15 exactT=True | QMC2: R=54754.0 stages=56/M=118 tailQ=277584424 tailR=0.0 detErr=5.3e-15 minEig=4.1e-11 exactT=True
+  T=1e10: prefix=63 ok=True | KO: R=1811.7 stages=78/M=131 tailQ=1053833908 tailR=0.0 detErr=5.3e-15 minEig=3.7e-17 exactT=True | QMC2: R=70413.5 stages=63/M=131 tailQ=2324588985 tailR=0.0 detErr=5.3e-15 minEig=6.1e-13 exactT=True
+
+trial 2 (seed 2000129)
+  T=1e5: prefix=25 ok=True | KO: R=481.1 stages=35/M=65 tailQ=14381 tailR=28.1 detErr=1.9e-15 minEig=6.3e-07 exactT=True | QMC2: R=958.3 stages=25/M=65 tailQ=3091 tailR=28.1 detErr=1.9e-15 minEig=3.4e-05 exactT=True
+  T=1e6: prefix=33 ok=True | KO: R=873.0 stages=46/M=78 tailQ=3251 tailR=0.5 detErr=5.3e-15 minEig=4.3e-09 exactT=True | QMC2: R=5670.9 stages=33/M=78 tailQ=108704 tailR=257.8 detErr=1.9e-15 minEig=1.6e-06 exactT=True
+  T=1e7: prefix=41 ok=True | KO: R=1300.3 stages=55/M=92 tailQ=2307279 tailR=0.0 detErr=5.3e-15 minEig=6.9e-11 exactT=True | QMC2: R=14662.7 stages=41/M=92 tailQ=59694 tailR=20.8 detErr=5.3e-15 minEig=4.3e-08 exactT=True
+  T=1e8: prefix=48 ok=True | KO: R=1713.2 stages=64/M=105 tailQ=18868174 tailR=0.0 detErr=5.3e-15 minEig=5.0e-13 exactT=True | QMC2: R=31085.9 stages=48/M=105 tailQ=23019334 tailR=2788.9 detErr=5.3e-15 minEig=1.7e-09 exactT=True
+  T=1e9: prefix=57 ok=True | KO: R=1726.7 stages=71/M=118 tailQ=125735613 tailR=0.0 detErr=5.3e-15 minEig=3.9e-15 exactT=True | QMC2: R=65314.9 stages=57/M=118 tailQ=100456144 tailR=0.0 detErr=5.3e-15 minEig=2.9e-11 exactT=True
+  T=1e10: prefix=64 ok=True | KO: R=1738.7 stages=78/M=131 tailQ=91023653 tailR=0.0 detErr=5.3e-15 minEig=3.0e-17 exactT=True | QMC2: R=86555.8 stages=64/M=131 tailQ=1226286380 tailR=0.0 detErr=5.3e-15 minEig=5.0e-13 exactT=True
+
+QSLB PILOT RESULT: PASS

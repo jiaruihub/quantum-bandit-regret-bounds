@@ -1,0 +1,123 @@
+[23:01:45] Starting A2 schedule cross-check
+[23:01:49] RESULT: ALL EXACTLY EQUAL (23 u values)
+[23:01:49] Finished A2 schedule cross-check: 3.77s
+[23:01:49] Starting pilots
+[23:01:49] Finished pilots: 0.14s
+[23:01:49] Starting Figure A data
+[23:01:49] A2: 8 rational samples per octave; numerical, not certified
+[23:01:49] A2 progress log2(u)~0.000, samples=1 ratio=124.6344 [last node 0.03s]
+[23:01:49] A2 progress log2(u)~1.000, samples=9 ratio=92.9076 [last node 0.00s]
+[23:01:49] A2 progress log2(u)~2.000, samples=17 ratio=53.4364 [last node 0.00s]
+[23:01:49] A2 progress log2(u)~3.000, samples=25 ratio=45.1470 [last node 0.00s]
+[23:01:49] A2 progress log2(u)~4.000, samples=33 ratio=41.9586 [last node 0.01s]
+[23:01:49] A2 progress log2(u)~5.000, samples=41 ratio=19.1919 [last node 0.01s]
+[23:01:49] A2 progress log2(u)~6.000, samples=49 ratio=17.4024 [last node 0.01s]
+[23:01:49] A2 progress log2(u)~7.000, samples=57 ratio=14.2568 [last node 0.01s]
+[23:01:49] A2 progress log2(u)~8.000, samples=65 ratio=13.2186 [last node 0.01s]
+[23:01:49] A2 progress log2(u)~9.000, samples=73 ratio=12.3201 [last node 0.02s]
+[23:01:50] A2 progress log2(u)~10.000, samples=81 ratio=11.5481 [last node 0.02s]
+[23:01:50] A2 progress log2(u)~11.000, samples=89 ratio=10.8520 [last node 0.02s]
+[23:01:50] A2 progress log2(u)~12.000, samples=97 ratio=10.4660 [last node 0.03s]
+[23:01:50] A2 progress log2(u)~13.000, samples=105 ratio=9.8986 [last node 0.03s]
+[23:01:50] A2 progress log2(u)~14.000, samples=113 ratio=9.3885 [last node 0.04s]
+[23:01:51] A2 progress log2(u)~15.000, samples=121 ratio=7.7490 [last node 0.04s]
+[23:01:51] A2 progress log2(u)~16.000, samples=129 ratio=7.3853 [last node 0.05s]
+[23:01:52] A2 progress log2(u)~17.000, samples=137 ratio=7.0539 [last node 0.06s]
+[23:01:52] A2 progress log2(u)~18.000, samples=145 ratio=6.7507 [last node 0.06s]
+[23:01:53] A2 progress log2(u)~19.000, samples=153 ratio=6.4723 [last node 0.07s]
+[23:01:53] A2 progress log2(u)~20.000, samples=161 ratio=6.2159 [last node 0.08s]
+[23:01:54] A2 progress log2(u)~21.000, samples=169 ratio=5.9789 [last node 0.10s]
+[23:01:55] A2 progress log2(u)~22.000, samples=177 ratio=5.7593 [last node 0.11s]
+[23:01:56] A2 progress log2(u)~23.000, samples=185 ratio=5.5552 [last node 0.12s]
+[23:01:57] A2 progress log2(u)~24.000, samples=193 ratio=5.3650 [last node 0.13s]
+[23:01:58] A2 progress log2(u)~25.000, samples=201 ratio=5.1874 [last node 0.15s]
+[23:01:59] A2 progress log2(u)~26.000, samples=209 ratio=5.0212 [last node 0.16s]
+[23:02:01] A2 progress log2(u)~27.000, samples=217 ratio=4.8653 [last node 0.17s]
+[23:02:02] A2 progress log2(u)~28.000, samples=225 ratio=4.7187 [last node 0.19s]
+[23:02:04] A2 progress log2(u)~29.000, samples=233 ratio=4.0520 [last node 0.20s]
+[23:02:05] A2 progress log2(u)~30.000, samples=241 ratio=3.9368 [last node 0.23s]
+[23:02:07] A2 progress log2(u)~31.000, samples=249 ratio=3.8280 [last node 0.24s]
+[23:02:09] A2 progress log2(u)~32.000, samples=257 ratio=3.7250 [last node 0.26s]
+[23:02:12] A2 progress log2(u)~33.000, samples=265 ratio=3.6274 [last node 0.31s]
+[23:02:14] A2 progress log2(u)~34.000, samples=273 ratio=3.5511 [last node 0.29s]
+[23:02:16] A2 progress log2(u)~35.000, samples=281 ratio=1.7314 [last node 0.31s]
+[23:02:19] A2 progress log2(u)~36.000, samples=289 ratio=1.6893 [last node 0.34s]
+[23:02:22] A2 progress log2(u)~37.000, samples=297 ratio=1.6493 [last node 0.36s]
+[23:02:25] A2 progress log2(u)~38.000, samples=305 ratio=1.6111 [last node 0.38s]
+[23:02:28] A2 progress log2(u)~39.000, samples=313 ratio=1.5746 [last node 0.42s]
+[23:02:32] A2 progress log2(u)~40.000, samples=321 ratio=1.5397 [last node 0.45s]
+[23:02:35] A2 progress log2(u)~41.000, samples=329 ratio=1.5064 [last node 0.47s]
+[23:02:39] A2 progress log2(u)~42.000, samples=337 ratio=1.4745 [last node 0.51s]
+[23:02:44] A2 progress log2(u)~43.000, samples=345 ratio=1.4439 [last node 0.57s]
+[23:02:48] A2 progress log2(u)~44.000, samples=353 ratio=1.4145 [last node 0.55s]
+[23:02:53] A2 progress log2(u)~45.000, samples=361 ratio=1.3863 [last node 0.62s]
+[23:02:58] A2 progress log2(u)~46.000, samples=369 ratio=1.3592 [last node 0.63s]
+[23:03:03] A2 progress log2(u)~47.000, samples=377 ratio=1.3332 [last node 0.67s]
+[23:03:09] A2 progress log2(u)~48.000, samples=385 ratio=1.3081 [last node 0.78s]
+[23:03:15] A2 progress log2(u)~49.000, samples=393 ratio=1.2840 [last node 0.74s]
+[23:03:21] A2 progress log2(u)~50.000, samples=401 ratio=1.2607 [last node 0.80s]
+[23:03:28] A2 progress log2(u)~51.000, samples=409 ratio=1.2382 [last node 0.86s]
+[23:03:35] A2 progress log2(u)~52.000, samples=417 ratio=1.2166 [last node 0.90s]
+[23:03:43] A2 progress log2(u)~53.000, samples=425 ratio=1.0702 [last node 0.97s]
+[23:03:51] A2 progress log2(u)~54.000, samples=433 ratio=1.0521 [last node 1.02s]
+[23:04:00] A2 progress log2(u)~55.000, samples=441 ratio=1.0346 [last node 1.27s]
+[23:04:09] A2 progress log2(u)~56.000, samples=449 ratio=1.0182 [last node 1.16s]
+[23:04:19] A2 progress log2(u)~57.000, samples=457 ratio=1.0018 [last node 1.26s]
+[23:04:30] A2 progress log2(u)~58.000, samples=465 ratio=0.9859 [last node 1.36s]
+[23:04:41] A2 progress log2(u)~59.000, samples=473 ratio=0.9705 [last node 1.55s]
+[23:04:54] A2 progress log2(u)~60.000, samples=481 ratio=0.9556 [last node 1.70s]
+[23:04:54] A2 sampled sign changes: 15; NOT exact crossover thresholds
+[23:04:54] Finished Figure A data: 185.53s
+[23:04:54] Starting QMAB paired_uniform
+[23:04:55] [B:paired_uniform] gap=0.0001: 100 paired trials done
+[23:04:55] [B:paired_uniform] gap=0.0003: 100 paired trials done
+[23:04:55] [B:paired_uniform] gap=0.001: 100 paired trials done
+[23:04:55] [B:paired_uniform] common-prefix calls checked: 9895; trajectory reuse == direct per-horizon run for all 3600 (trial, horizon, method) cells
+[23:04:55] [B:paired_uniform] wrote fig_b_*.csv in 1.0s
+[23:04:55] Finished QMAB paired_uniform: 0.98s
+[23:04:55] Starting QSLB paired_uniform
+[23:05:00] [C:paired_uniform] d=2: 100 paired trials x 6 horizons done
+[23:05:05] [C:paired_uniform] d=3: 100 paired trials x 6 horizons done
+[23:05:12] [C:paired_uniform] d=4: 100 paired trials x 6 horizons done
+[23:05:12] [C:paired_uniform] common-prefix stages checked: 108355
+[23:05:12] [C:paired_uniform] wrote fig_c_*.csv in 16.6s
+[23:05:12] Finished QSLB paired_uniform: 16.66s
+[23:05:12] Starting QMAB zero_error
+[23:05:12] [B:zero_error] gap=0.0001: 100 paired trials done
+[23:05:12] [B:zero_error] gap=0.0003: 100 paired trials done
+[23:05:13] [B:zero_error] gap=0.001: 100 paired trials done
+[23:05:13] [B:zero_error] common-prefix calls checked: 10200; trajectory reuse == direct per-horizon run for all 3600 (trial, horizon, method) cells
+[23:05:13] [B:zero_error] wrote sensitivity_qmab_zero_error_*.csv in 0.6s
+[23:05:13] Finished QMAB zero_error: 0.61s
+[23:05:13] Starting QSLB zero_error
+[23:05:16] [C:zero_error] d=2: 100 paired trials x 6 horizons done
+[23:05:21] [C:zero_error] d=3: 100 paired trials x 6 horizons done
+[23:05:28] [C:zero_error] d=4: 100 paired trials x 6 horizons done
+[23:05:28] [C:zero_error] common-prefix stages checked: 108393
+[23:05:28] [C:zero_error] wrote sensitivity_qslb_zero_error_*.csv in 15.1s
+[23:05:28] Finished QSLB zero_error: 15.08s
+[23:05:28] Starting QMAB independent_uniform
+[23:05:28] [B:independent_uniform] gap=0.0001: 100 paired trials done
+[23:05:28] [B:independent_uniform] gap=0.0003: 100 paired trials done
+[23:05:28] [B:independent_uniform] gap=0.001: 100 paired trials done
+[23:05:28] [B:independent_uniform] common-prefix calls checked: 0; trajectory reuse == direct per-horizon run for all 3600 (trial, horizon, method) cells
+[23:05:29] [B:independent_uniform] wrote sensitivity_qmab_independent_uniform_*.csv in 0.8s
+[23:05:29] Finished QMAB independent_uniform: 0.80s
+[23:05:29] Starting QSLB independent_uniform
+[23:05:33] [C:independent_uniform] d=2: 100 paired trials x 6 horizons done
+[23:05:38] [C:independent_uniform] d=3: 100 paired trials x 6 horizons done
+[23:05:45] [C:independent_uniform] d=4: 100 paired trials x 6 horizons done
+[23:05:45] [C:independent_uniform] common-prefix stages checked: 0
+[23:05:45] [C:independent_uniform] wrote sensitivity_qslb_independent_uniform_*.csv in 16.7s
+[23:05:45] Finished QSLB independent_uniform: 16.75s
+[23:05:46] Starting figure A1
+[23:05:47] Finished figure A1: 0.94s
+[23:05:47] Starting figure A2
+[23:05:47] Finished figure A2: 0.36s
+[23:05:47] Starting figure B
+[23:05:48] Finished figure B: 0.42s
+[23:05:48] Starting figure C
+[23:05:48] Finished figure C: 0.41s
+[23:05:48] Starting combined 1x4 figure
+[23:05:49] Finished combined 1x4 figure: 1.28s
+[23:05:49] TOTAL wall-clock: 244.42s; reference_schedule_check=passed; numerical certification=not_certified

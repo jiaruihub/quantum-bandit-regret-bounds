@@ -1,0 +1,323 @@
+{
+  "schema": "controlled_outputs/2",
+  "run_id": "d3bfa8e00bda4769b09e1e718c95937d",
+  "state": "completed",
+  "started_utc": "2026-10-07T05:01:45.361969+00:00",
+  "configuration": {
+    "SIGMA": 0.5,
+    "SIGMA_Q": "1/2",
+    "DELTA": 0.0001,
+    "DELTA_Q": "1/10000",
+    "C_KO": 1.0,
+    "C_2": 1.0,
+    "MASTER_SEED": 123,
+    "MAIN_TRIALS": 100,
+    "HORIZONS": [
+      100000,
+      1000000,
+      10000000,
+      100000000,
+      1000000000,
+      10000000000
+    ],
+    "METHODS": [
+      "KO",
+      "QMC2"
+    ],
+    "QMAB_GAPS": [
+      0.0001,
+      0.0003,
+      0.001
+    ],
+    "QMAB_OPT_MEAN": 0.5,
+    "QSLB_DIMS": [
+      2,
+      3,
+      4
+    ],
+    "QSLB_N_ACTIONS": 50,
+    "QSLB_GAP_MIN": 0.0001,
+    "QSLB_GAP_MAX": 0.01,
+    "QSLB_LAMBDA": 1.0,
+    "QSLB_L": 1.0,
+    "QSLB_S": 1.0,
+    "PRIMARY_KERNEL": "paired_uniform",
+    "SENSITIVITY_KERNELS": [
+      "zero_error",
+      "independent_uniform"
+    ],
+    "BOOTSTRAP_RESAMPLES": 2000,
+    "BOOTSTRAP_SEED": 20261006,
+    "CI_LEVEL": 0.95,
+    "A1_LOG2_U_MIN": -1,
+    "A1_LOG2_U_MAX": 60,
+    "A1_POINTS_PER_OCTAVE": 16,
+    "A1_CONSTANT_RATIOS": [
+      0.25,
+      0.5,
+      1.0,
+      2.0,
+      4.0
+    ],
+    "A2_POINTS_PER_OCTAVE": 8,
+    "A2_LOG2_U_MIN": 0,
+    "A2_LOG2_U_MAX": 60,
+    "A2_U_SIGNIFICANT_DIGITS": 12,
+    "requested_trials": 100,
+    "schedule_max_exp": 20,
+    "skip_tests": true,
+    "skip_schedule_check": false
+  },
+  "source_sha256": {
+    "bootstrap_stats.py": "3849cb06a3de54b6d0a220a49cc2a8db226366aaba30986b6ddeadc6fac2b73d",
+    "compare_outputs.py": "67c756aea7850b53b07c1a699279b5167024e8fad32f824515b259359eea6306",
+    "experiment_config.py": "9389696c5e717506129064ca795c78063d654ab2f8bb18cf6e7e0de95e4176e2",
+    "experiment_io.py": "278264d3e6c031d30753716484ab2ae62dc7098d274c396ce11168cf3eadd5b9",
+    "experiment_summary.py": "3a96b369c36e1a2f4e69eebe867ceeb479333087332b076cd4f18f3f0fe37826",
+    "finite_schedules.py": "0418a3f922f87238d9fe39a5cb1f339cc03c7b6a99f3b94e5fb68b189e6ac84e",
+    "kernels.py": "f74c2f33744b544268c8fda33f58f0a504e08de1bca5782d5908450820fbeece",
+    "ko_schedule_reference.py": "2d1c701fd5701e4d93cf66673a05f092e3dad77efd4ae01d2206ce9a89079eeb",
+    "make_figures.py": "50dc7512246348ea4b5f6d9e9138aa4eb268832741b30d9e9b829a18a42dad62",
+    "numerical_diagnostics.py": "77cf96edae5d703aedb627ed79eaa3a6c53cadf66ceb8d9455712cdc5f8ab292",
+    "output_manifest.py": "978b6fffdf020ec0050d1169ea5dbeacdbdd36f9cbb980b6ec4e632c95e34e0f",
+    "plot_style.py": "26311ea0291f17efa465bf2b2a22dd25d23148464af08e95a2b815fb1066f61f",
+    "plotting_example.py": "d3500e330caa28c3c8b1522e6313a1781ec4577e0622b416bc46b2977348866c",
+    "qlinucb.py": "ae11d727a72ebefa931e8d89b2174cc6d44d9c206e3e4a48d6dc7e3b0367e2e1",
+    "qmc2_schedule_reference.py": "c4b01d2d83ee5637d1f4862dea4cd2ed9456e0cbbda4d96b0a0e2115c9562e3c",
+    "qucb.py": "b13f6701728fbba728ffa751833c8bdc921abf32fcd55b9c0c6b4a1e3b23be7d",
+    "query_budgets.py": "c0478c1284fa4087494b152d27110e05d53305b78b0be3c55b52a50e919d0cba",
+    "refresh_figures.py": "1dcdd0df99f1e4c2a075b1426ef7d9b697ec637051a01e91e54f46faddb2ffb8",
+    "run_all.py": "5662c660cb7c7cb6e2f45a0434337a04202550d44c8bf8515493b3fd60ba221f",
+    "run_figure_a.py": "2e42c1b7a6b00e14fb8d4fe02009cd045d81386510a539a34500d7624a629e41",
+    "run_figure_b.py": "29c672c8f1e2a7f52a86eb0ab6f78db3b49d5bb28c7a8402d0063b50e151d3ba",
+    "run_figure_c.py": "82c5177ce13e274daca7e04f85fe9fdf5844dc3633dae6ccfca52689a7c36b92",
+    "run_pilots.py": "758e8c8ce64bf18a8b9c5939d6ca2beaf586094ede1c4a2db113e5c8b0490f3d",
+    "schedule_reference_numeric.py": "2e04dd96b29372b023ceefb5e8ae3a76370ca474eddf30036a01210ba7755ea3",
+    "validate_estimator_schedules.py": "4e4850e26700e667a54fe51838196c4355770468cdd65d988ec0868521ed2f4f",
+    "tests/conftest.py": "d8b2869aa8eac2206b490e4b76f49d6511a6da1c99506a96dc15caada93562a8",
+    "tests/test_finite_schedules.py": "1e2030b7cde67f42ab79cf9840c6e46daea77e96a689d29bbb73971bf8d9d344",
+    "tests/test_kernels.py": "c56a259e69d512043a5a52a36ff8f0a133a611c45fd95ab10a3b55c87ba9178c",
+    "tests/test_numerical_contracts.py": "3402c8d7cd2b33e75f5490f1a88816ce8af45f50b993e3d26f45279663a02644",
+    "tests/test_project_interfaces.py": "95d3541dff03ed66aae1c99ab5f501e5b512bc69f02cce3472164dd15c8ec9c3",
+    "tests/test_qlinucb.py": "36775dfa053b182c9c7b2ef1edb2a3ac3ff8a6ff2d662a37822b7c1b32139d1a",
+    "tests/test_qucb.py": "91755fc8986d02a23ceacc01aeabf4291cd2d88e9d8cf028ffef5dca21d8af69",
+    "tests/test_query_budgets.py": "e2c1b995240ddb1d5144dc398ccf33a1c44e2a4e7c7fca45f1b217002f97ce96"
+  },
+  "artifacts": {
+    "logs/crosscheck_process.log": {
+      "sha256": "7db7f0b1796f5b467021ace426bdb34d283e85cd5aeca562bdaa6df7fc605142",
+      "size_bytes": 3673
+    },
+    "logs/estimator_schedule_crosscheck.csv": {
+      "sha256": "b9b0a215c19fff5d0fe36ed3f701d75e9238e13d69a0a0ea8697cb4fafdf8593",
+      "size_bytes": 4416
+    },
+    "logs/estimator_schedule_crosscheck.log": {
+      "sha256": "7db7f0b1796f5b467021ace426bdb34d283e85cd5aeca562bdaa6df7fc605142",
+      "size_bytes": 3673
+    },
+    "logs/pilot_qmab.log": {
+      "sha256": "1de55b21cb84c9f6f450850566d225b8ec549b1a492597ba1254efd99709dc34",
+      "size_bytes": 5354
+    },
+    "logs/pilot_qslb.log": {
+      "sha256": "3c2b2be9e3d3b3b704fd46413a2c493990f89b097d9a34f1d27b54e860a0333f",
+      "size_bytes": 4495
+    },
+    "data/fig_a1_normalized_query_budgets.csv": {
+      "sha256": "501fa6bda8971e3bfdb3dad5d87629ee95a625206bdd022e2fd805733598f0a5",
+      "size_bytes": 106501
+    },
+    "data/fig_a1_constant_sensitivity.csv": {
+      "sha256": "8ac6a2a8c93c67c2d68863fc12af065e86f9e93399aeffc000a6d012c38deb12",
+      "size_bytes": 361028
+    },
+    "data/fig_a2_finite_query_caps.csv": {
+      "sha256": "387664f9d416e19085c3490fde4d003a940fffc019c52fd68e45f944fae7dff6",
+      "size_bytes": 121479
+    },
+    "data/fig_a2_sampled_ordering_changes.json": {
+      "sha256": "f301489c6f5dc833e670e70e98a99d29c1e15baea05562b45aaa8613ce224adf",
+      "size_bytes": 4987
+    },
+    "data/fig_b_trials.csv": {
+      "sha256": "0e9e29bf5996d14f6a1dadbf179df1219a31ba8c50bc91d3dd0331c0aacfbc91",
+      "size_bytes": 947856
+    },
+    "data/fig_b_summary.csv": {
+      "sha256": "114b623b2ba5b791a6a8e9d8af728ec454de74d333ea288b8a79468efb690171",
+      "size_bytes": 9004
+    },
+    "data/fig_b_calls.csv": {
+      "sha256": "f6dd361ec351e7fb9dc20df32b69a75fd8bb7f2bab8917bfdf27e19e0230d856",
+      "size_bytes": 3793961
+    },
+    "data/fig_c_trials.csv": {
+      "sha256": "d59c8c3d0e1cf541ca99a4ed8584a9b7a3a2ada6a8f32ea86763f3cf81abc3eb",
+      "size_bytes": 1774390
+    },
+    "data/fig_c_summary.csv": {
+      "sha256": "83b0229f1bf270cb2b16c70ed3620ebd1bfa9c6df8b0ad26068a6cbdbbe580bb",
+      "size_bytes": 9046
+    },
+    "data/fig_c_stages_tmax.csv": {
+      "sha256": "c2d002607f0dcc6f3c5a364e01aaef165a7c28030b5f8db141a92757f8adecea",
+      "size_bytes": 12999639
+    },
+    "data/fig_c_instances.csv": {
+      "sha256": "250b9bc370994aa18db05204549371a52e4cfe7254fd9c083591909c7a325591",
+      "size_bytes": 16405
+    },
+    "data/sensitivity_qmab_zero_error_trials.csv": {
+      "sha256": "95648f07d726d3f3302fc27322f2b9ad40fbfced80b58d7b5edf1224dd6ad418",
+      "size_bytes": 813529
+    },
+    "data/sensitivity_qmab_zero_error_summary.csv": {
+      "sha256": "ad51b4586f7bea0444d923b6481dc7c39507847d51f0fe53f63418951fd53097",
+      "size_bytes": 8793
+    },
+    "data/sensitivity_qslb_zero_error_trials.csv": {
+      "sha256": "20c80623f817d98c8e5ef93f661056af15b8a738636888e08354cc09c7a97b48",
+      "size_bytes": 1640855
+    },
+    "data/sensitivity_qslb_zero_error_summary.csv": {
+      "sha256": "288a3e92af92adb256bb9ebaab494d172ba9fb512241d6ef0de1cf3795fb52a3",
+      "size_bytes": 8911
+    },
+    "data/sensitivity_qmab_independent_uniform_trials.csv": {
+      "sha256": "a5508daa6f7c027ce96efd6dcc244661a1925d39053b5fd36aa079602f0ff420",
+      "size_bytes": 947709
+    },
+    "data/sensitivity_qmab_independent_uniform_summary.csv": {
+      "sha256": "c40f51e826433d715b44986627559471bc2f4f21091a74d20c15e794afaf391e",
+      "size_bytes": 9086
+    },
+    "data/sensitivity_qslb_independent_uniform_trials.csv": {
+      "sha256": "31ee0582eeedd6a3ea38fe08fca6c62bd77eba214c617cda0abbd28506fea991",
+      "size_bytes": 1774419
+    },
+    "data/sensitivity_qslb_independent_uniform_summary.csv": {
+      "sha256": "5660fd801bb0503f90e3b1ad4168eb5788ebbc55cf51314da583e1be6e3694f6",
+      "size_bytes": 9119
+    },
+    "logs/runtime.json": {
+      "sha256": "3d9d7f1cf243d0ab4477585c80c441a9ecab01ade86ff65f69371b74ebaae4b6",
+      "size_bytes": 698
+    },
+    "logs/environment.json": {
+      "sha256": "c77c0a33df715263dd688800760a3cd3797967f9018e607d90914bd7fa77a7b4",
+      "size_bytes": 251
+    },
+    "logs/run_all.log": {
+      "sha256": "b409fa25c547aaeddfc3940c74199d7c415f38eeaaf9c5655f83a587e8c64825",
+      "size_bytes": 8855
+    },
+    "figures/fig_qmab_regret.pdf": {
+      "sha256": "d7db1c94792e43c71c55cd8718b1bc52162202f8c60d995a802b7af983622ade",
+      "size_bytes": 21142
+    },
+    "figures/fig_qmab_regret.png": {
+      "sha256": "af86915c39c2c9c59558a4a3357705471daf6713cedac05b9aa51050b27c5fa0",
+      "size_bytes": 95731
+    },
+    "figures/fig_qslb_regret.pdf": {
+      "sha256": "8bed66f27b688155881630443b90db204102a9fd8098e7995189f0b1b265bac8",
+      "size_bytes": 18733
+    },
+    "figures/fig_qslb_regret.png": {
+      "sha256": "3fe42ed83fdd71ad3b9089b270556f30ad66bd463e8d43b42c0fd545b8056468",
+      "size_bytes": 96594
+    }
+  },
+  "steps": {
+    "A2 schedule cross-check": {
+      "state": "passed",
+      "seconds": 3.77
+    },
+    "pilots": {
+      "state": "passed",
+      "seconds": 0.14
+    },
+    "Figure A data": {
+      "state": "passed",
+      "seconds": 185.53
+    },
+    "QMAB paired_uniform": {
+      "state": "passed",
+      "seconds": 0.98
+    },
+    "QSLB paired_uniform": {
+      "state": "passed",
+      "seconds": 16.66
+    },
+    "QMAB zero_error": {
+      "state": "passed",
+      "seconds": 0.61
+    },
+    "QSLB zero_error": {
+      "state": "passed",
+      "seconds": 15.08
+    },
+    "QMAB independent_uniform": {
+      "state": "passed",
+      "seconds": 0.8
+    },
+    "QSLB independent_uniform": {
+      "state": "passed",
+      "seconds": 16.75
+    },
+    "figure A1": {
+      "state": "passed",
+      "seconds": 0.94
+    },
+    "figure A2": {
+      "state": "passed",
+      "seconds": 0.36
+    },
+    "figure B": {
+      "state": "passed",
+      "seconds": 0.42
+    },
+    "figure C": {
+      "state": "passed",
+      "seconds": 0.41
+    },
+    "combined 1x4 figure": {
+      "state": "passed",
+      "seconds": 1.28
+    },
+    "figure refresh": {
+      "state": "passed",
+      "seconds": 0.5
+    }
+  },
+  "experiment_kind": "controlled_estimator_interface",
+  "estimator_output_kind": "synthetic",
+  "cost_model": "normalized_interface",
+  "numerical_certification": "not_certified",
+  "strict_theorem_eligible": false,
+  "query_budgets": {
+    "A1_B_C": "normalized_interface",
+    "A2": "explicit_finite_schedule"
+  },
+  "validation": {
+    "reference_agreement": "passed",
+    "numerical_certification": "not_certified",
+    "A2_schedule_generation": "passed"
+  },
+  "finished_utc": "2026-10-07T08:08:37.071584+00:00",
+  "figure_refresh": {
+    "state": "completed",
+    "started_utc": "2026-10-07T08:08:36.572074+00:00",
+    "run_id": "d3bfa8e00bda4769b09e1e718c95937d",
+    "finished_utc": "2026-10-07T08:08:37.071584+00:00",
+    "seconds": 0.5,
+    "figures": [
+      "figures/fig_qmab_regret.pdf",
+      "figures/fig_qmab_regret.png",
+      "figures/fig_qslb_regret.pdf",
+      "figures/fig_qslb_regret.png"
+    ],
+    "retired_figures": []
+  }
+}

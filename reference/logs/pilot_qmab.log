@@ -1,0 +1,41 @@
+QMAB pilot: gap=0.0001, kernel=paired_uniform, trials=3, horizons=[100000, 1000000, 10000000, 100000000, 1000000000, 10000000000]
+means=(0.4999, 0.5), sigma=0.5, delta=0.0001, c_KO=1.0, c_2=1.0
+
+trial 0 (seed 123): common-prefix calls=33 ok=True (ok); init cost KO=22 QMC2=32
+  first calls (method, id, phase, arm, eps, budget, U, estimate):
+    KO    0 init     arm=0 eps=0.5 budget=11 U=-0.908025 est=0.04588733
+    KO    1 init     arm=1 eps=0.5 budget=11 U=-0.213311 est=0.39334436
+    KO    2 adaptive arm=1 eps=0.25 budget=21 U=-0.573522 est=0.35661959
+    KO    3 adaptive arm=1 eps=0.125 budget=41 U=-0.342786 est=0.45715178
+    KO    4 adaptive arm=1 eps=0.0625 budget=82 U=-0.257183 est=0.48392608
+    KO    5 adaptive arm=1 eps=0.03125 budget=164 U=+0.955170 est=0.52984905
+    QMC2  0 init     arm=0 eps=0.5 budget=16 U=-0.908025 est=0.04588733
+    QMC2  1 init     arm=1 eps=0.5 budget=16 U=-0.213311 est=0.39334436
+    QMC2  2 adaptive arm=1 eps=0.25 budget=42 U=-0.573522 est=0.35661959
+    QMC2  3 adaptive arm=1 eps=0.125 budget=117 U=-0.342786 est=0.45715178
+    QMC2  4 adaptive arm=1 eps=0.0625 budget=342 U=-0.257183 est=0.48392608
+    QMC2  5 adaptive arm=1 eps=0.03125 budget=1012 U=+0.955170 est=0.52984905
+  T=1e5: KO: R=2.090 calls=23 upd=21 tailQ=37279 tailR=0.000 fallback=False exactT=True direct==reuse=True | QMC2: R=1.277 calls=15 upd=13 tailQ=51928 tailR=0.000 fallback=False exactT=True direct==reuse=True
+  T=1e6: KO: R=2.090 calls=27 upd=25 tailQ=309953 tailR=0.000 fallback=False exactT=True direct==reuse=True | QMC2: R=38.601 calls=21 upd=19 tailQ=142033 tailR=14.203 fallback=False exactT=True direct==reuse=True
+  T=1e7: KO: R=2.090 calls=30 upd=28 tailQ=4625938 tailR=0.000 fallback=False exactT=True direct==reuse=True | QMC2: R=61.399 calls=25 upd=23 tailQ=776417 tailR=0.000 fallback=False exactT=True direct==reuse=True
+  T=1e8: KO: R=2.090 calls=34 upd=32 tailQ=14328553 tailR=0.000 fallback=False exactT=True direct==reuse=True | QMC2: R=61.399 calls=27 upd=25 tailQ=53018307 tailR=0.000 fallback=False exactT=True direct==reuse=True
+  T=1e9: KO: R=2.090 calls=37 upd=35 tailQ=314774752 tailR=0.000 fallback=False exactT=True direct==reuse=True | QMC2: R=61.399 calls=30 upd=28 tailQ=462313637 tailR=0.000 fallback=False exactT=True direct==reuse=True
+  T=1e10: KO: R=2.090 calls=40 upd=38 tailQ=4518344347 tailR=0.000 fallback=False exactT=True direct==reuse=True | QMC2: R=61.399 calls=33 upd=31 tailQ=4165250659 tailR=0.000 fallback=False exactT=True direct==reuse=True
+
+trial 1 (seed 1000126): common-prefix calls=36 ok=True (ok); init cost KO=22 QMC2=32
+  T=1e5: KO: R=2.090 calls=23 upd=21 tailQ=37279 tailR=0.000 fallback=False exactT=True direct==reuse=True | QMC2: R=1.277 calls=15 upd=13 tailQ=51928 tailR=0.000 fallback=False exactT=True direct==reuse=True
+  T=1e6: KO: R=16.728 calls=30 upd=28 tailQ=163576 tailR=0.000 fallback=False exactT=True direct==reuse=True | QMC2: R=61.399 calls=21 upd=19 tailQ=142033 tailR=0.000 fallback=False exactT=True direct==reuse=True
+  T=1e7: KO: R=16.728 calls=33 upd=31 tailQ=4479561 tailR=0.000 fallback=False exactT=True direct==reuse=True | QMC2: R=636.505 calls=26 upd=24 tailQ=2730104 tailR=273.010 fallback=False exactT=True direct==reuse=True
+  T=1e8: KO: R=16.728 calls=37 upd=35 tailQ=14182176 tailR=0.000 fallback=False exactT=True direct==reuse=True | QMC2: R=860.959 calls=30 upd=28 tailQ=45022710 tailR=0.000 fallback=False exactT=True direct==reuse=True
+  T=1e9: KO: R=16.728 calls=40 upd=38 tailQ=314628375 tailR=0.000 fallback=False exactT=True direct==reuse=True | QMC2: R=860.959 calls=33 upd=31 tailQ=454318040 tailR=0.000 fallback=False exactT=True direct==reuse=True
+  T=1e10: KO: R=16.728 calls=43 upd=41 tailQ=4518197970 tailR=0.000 fallback=False exactT=True direct==reuse=True | QMC2: R=860.959 calls=36 upd=34 tailQ=4157255062 tailR=0.000 fallback=False exactT=True direct==reuse=True
+
+trial 2 (seed 2000129): common-prefix calls=35 ok=True (ok); init cost KO=22 QMC2=32
+  T=1e5: KO: R=4.182 calls=24 upd=22 tailQ=16368 tailR=0.000 fallback=False exactT=True direct==reuse=True | QMC2: R=6.470 calls=16 upd=14 tailQ=29402 tailR=2.940 fallback=False exactT=True direct==reuse=True
+  T=1e6: KO: R=8.364 calls=29 upd=27 tailQ=247220 tailR=0.000 fallback=False exactT=True direct==reuse=True | QMC2: R=61.399 calls=21 upd=19 tailQ=142033 tailR=0.000 fallback=False exactT=True direct==reuse=True
+  T=1e7: KO: R=8.364 calls=32 upd=30 tailQ=4563205 tailR=0.000 fallback=False exactT=True direct==reuse=True | QMC2: R=363.495 calls=26 upd=24 tailQ=2730104 tailR=0.000 fallback=False exactT=True direct==reuse=True
+  T=1e8: KO: R=8.364 calls=36 upd=34 tailQ=14265820 tailR=0.000 fallback=False exactT=True direct==reuse=True | QMC2: R=363.495 calls=29 upd=27 tailQ=49997352 tailR=0.000 fallback=False exactT=True direct==reuse=True
+  T=1e9: KO: R=8.364 calls=39 upd=37 tailQ=314712019 tailR=0.000 fallback=False exactT=True direct==reuse=True | QMC2: R=363.495 calls=32 upd=30 tailQ=459292682 tailR=0.000 fallback=False exactT=True direct==reuse=True
+  T=1e10: KO: R=8.364 calls=42 upd=40 tailQ=4518281614 tailR=0.000 fallback=False exactT=True direct==reuse=True | QMC2: R=363.495 calls=35 upd=33 tailQ=4162229704 tailR=0.000 fallback=False exactT=True direct==reuse=True
+
+QMAB PILOT RESULT: PASS

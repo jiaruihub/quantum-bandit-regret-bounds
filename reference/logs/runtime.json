@@ -1,0 +1,27 @@
+{
+  "total_seconds": 244.42,
+  "steps": {
+    "A2 schedule cross-check": 3.77,
+    "pilots": 0.14,
+    "Figure A data": 185.53,
+    "QMAB paired_uniform": 0.98,
+    "QSLB paired_uniform": 16.66,
+    "QMAB zero_error": 0.61,
+    "QSLB zero_error": 15.08,
+    "QMAB independent_uniform": 0.8,
+    "QSLB independent_uniform": 16.75,
+    "figure A1": 0.94,
+    "figure A2": 0.36,
+    "figure B": 0.42,
+    "figure C": 0.41,
+    "combined 1x4 figure": 1.28
+  },
+  "status": {
+    "unit_tests": "not_run",
+    "reference_agreement": "passed",
+    "numerical_certification": "not_certified",
+    "pilots": "passed",
+    "A2_schedule_generation": "passed"
+  },
+  "trials": 100
+}

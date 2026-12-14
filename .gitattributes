@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.pdf binary
+*.png binary
+# The original manifest hashes the exact bytes, including line endings.
+reference/** -text
+reference/data/** linguist-generated
+reference/logs/** linguist-generated
